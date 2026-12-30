@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">tkhwang-ace-vault</title>
+  <desc id="desc">AI와 함께 쓰는 Obsidian vault 템플릿. Todoist에 저장한 링크를 Obsidian vault의 + inbox로 가져오고, Atlas(지식), Calendar(시간), Efforts(실행)로 정리합니다. AI 폴더에는 AI가 따를 규칙이 있습니다.</desc>
+
+  <rect width="1200" height="400" rx="24" fill="#13244B"/>
+
+  <g id="title-block" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+    <text x="65" y="60" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" letter-spacing="3" fill="#9AA5CE">OBSIDIAN VAULT TEMPLATE</text>
+    <text x="64" y="120" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#FDF4E2">tkhwang-ace-vault</text>
+    <rect x="66" y="138" width="234" height="4" rx="2" fill="#A2583B"/>
+    <text x="1136" y="82" text-anchor="end" font-size="26" fill="#F4EAD5">일단 inbox에 모으고,</text>
+    <text x="1136" y="118" text-anchor="end" font-size="26" fill="#F4EAD5">AI와 함께 정리합니다.</text>
+  </g>
+
+  <g id="flow" font-family="ui-monospace, SFMono-Regular, Menlo, 'Apple SD Gothic Neo', 'Noto Sans KR', monospace" font-size="23">
+    <!-- outside Obsidian -->
+    <rect x="64" y="239" width="180" height="72" rx="12" fill="#1B2F5C" stroke="#33487A" stroke-width="2"/>
+    <text x="154" y="283" text-anchor="middle" font-weight="700" fill="#FDF4E2">Todoist</text>
+
+    <!-- the vault -->
+    <rect x="396" y="176" width="740" height="184" rx="14" fill="#FCF8F0" stroke="#E3DACA" stroke-width="1.5"/>
+    <text x="424" y="208" font-size="18" letter-spacing="2" fill="#A2583B">OBSIDIAN VAULT</text>
+
+    <!-- Todoist to inbox, crossing into the vault -->
+    <text x="320" y="258" text-anchor="middle" font-size="18" fill="#C9D0EA">링크 가져오기</text>
+    <path d="M250 275H416M403 264L416 275L403 286" fill="none" stroke="#C1734B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="426" y="224" width="116" height="116" rx="12" fill="#A2583B"/>
+    <path d="M484 242V292M459 267H509" stroke="#FDF4E2" stroke-width="10" stroke-linecap="round"/>
+    <text x="484" y="326" text-anchor="middle" font-size="21" fill="#FDF4E2">inbox</text>
+
+    <!-- inbox to ACE -->
+    <g fill="none" stroke="#B4A992" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M550 282H622M586 282V238H622M586 282V326H622"/>
+      <path d="M614 231L622 238L614 245M614 275L622 282L614 289M614 319L622 326L614 333"/>
+    </g>
+    <g fill="#322F29" font-weight="700">
+      <text x="640" y="246">Atlas</text>
+      <text x="640" y="290">Calendar</text>
+      <text x="640" y="334">Efforts</text>
+    </g>
+    <g fill="#6B6355" font-size="21">
+      <text x="780" y="246">지식</text>
+      <text x="780" y="290">시간</text>
+      <text x="780" y="334">실행</text>
+    </g>
+
+    <path d="M880 224V340" stroke="#DCCFBC" stroke-width="2"/>
+    <text x="916" y="274" font-weight="700" fill="#A2583B">AI</text>
+    <text x="916" y="308" font-size="21" fill="#6B6355">AI가 따를 규칙</text>
+  </g>
+</svg>

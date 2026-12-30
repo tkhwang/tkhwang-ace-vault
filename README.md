@@ -20,7 +20,15 @@
 
 ### 1. Create your vault
 
-This repo is a public template, so keep your own notes in a **separate repo**. The script creates and connects it for you.
+This repo is a public template, so keep your own notes in a **separate repo**. The script creates and connects it for you. Run it either way:
+
+**Without cloning first**: the script clones the template into the folder you choose.
+
+```sh
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/tkhwang/tkhwang-ace-vault/main/x/setup.sh)"
+```
+
+**From a clone you already have**: the script can also rename or move the folder.
 
 ```sh
 git clone https://github.com/tkhwang/tkhwang-ace-vault.git my-vault
@@ -28,15 +36,15 @@ cd my-vault
 ./x/setup.sh
 ```
 
-You need to be logged in to the [GitHub CLI](https://cli.github.com) (`gh`). The script asks for a repo name and visibility; press Enter at both to create a **private** repo named after the folder (`my-vault`). If you choose public, anyone can read all your notes.
+You need to be logged in to the [GitHub CLI](https://cli.github.com) (`gh`). The script asks for a repo name, visibility and folder, then shows a summary before changing anything. Press Enter to accept each default: a **private** repo, in a folder with the same name as the repo. If you choose public, anyone can read all your notes.
 
-Without `gh`, create an empty repo yourself and run `./x/setup.sh <repo-url>`.
+Without `gh`, create an empty repo yourself and run `./x/setup.sh <repo-url>`, or add `setup <repo-url>` to the end of the `bash -c` command.
 
 The template stays connected as `upstream`, with push disabled so your notes can't end up in the template repo.
 
 ### 2. Open it in Obsidian
 
-Choose **Open folder as vault** and select the `my-vault` folder. The new-note location (`+`), daily notes, templates and attachment folder are already configured.
+Choose **Open folder as vault** and select your vault folder. The new-note location (`+`), daily notes, templates and attachment folder are already configured.
 
 ### 3. Connect your AI
 

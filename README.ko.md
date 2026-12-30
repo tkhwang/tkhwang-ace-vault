@@ -14,7 +14,7 @@
 1. 이 저장소를 받아 Obsidian에서 **Open folder as vault**로 엽니다.
 2. `AI/me.md`에 내 소개를 채웁니다.
 3. 새 노트는 `+`에 쌓고, 나중에 정리합니다.
-4. (선택) [Todoist Inbox 플러그인](#todoist-inbox-연동-선택)으로 Todoist에 저장한 링크를 `+`로 가져옵니다.
+4. (선택) [Knowledge Flow 플러그인](#knowledge-flow-연동-선택)으로 Todoist에 저장한 링크를 `+`로 가져옵니다.
 
 ## 설치
 
@@ -86,9 +86,9 @@ cd my-vault
 - `defuddle`: 웹 페이지에서 본문만 Markdown으로 추출
 - `knap`: JSON·CSV 데이터를 템플릿에 넣어 노트 생성
 
-## Todoist Inbox 연동 (선택)
+## Knowledge Flow 연동 (선택)
 
-[obsidian-todoist-inbox](https://github.com/tkhwang/obsidian-todoist-inbox)는 Todoist Inbox에 저장한 링크를 Obsidian 노트로 만드는 플러그인입니다. 휴대폰에서 논문, 영상, 글을 Todoist로 공유해 두면 `+`에 작업마다 노트가 하나씩 생깁니다.
+[knowledge-flow](https://github.com/tkhwang/knowledge-flow)는 Todoist Inbox에 저장한 링크를 Obsidian 노트로 만드는 플러그인입니다. 휴대폰에서 논문, 영상, 글을 Todoist로 공유해 두면 `+`에 작업마다 노트가 하나씩 생깁니다.
 
 - Todoist는 **읽기만** 합니다. 작업을 완료하거나 수정하지 않습니다.
 - 링크가 없는 작업과 Inbox 밖의 프로젝트는 가져오지 않습니다.
@@ -97,15 +97,15 @@ cd my-vault
 **설치** (데스크톱 전용, Obsidian 1.11.4 이상, Node.js와 pnpm 필요)
 
 ```sh
-git clone https://github.com/tkhwang/obsidian-todoist-inbox.git
-cd obsidian-todoist-inbox
+git clone https://github.com/tkhwang/knowledge-flow.git
+cd knowledge-flow
 pnpm install
 pnpm local <my-vault-경로>
 ```
 
-1. Obsidian을 다시 열고 **Settings → Community plugins**에서 **Todoist Inbox**를 켭니다.
+1. Obsidian을 다시 열고 **Settings → Community plugins**에서 **Knowledge Flow**를 켭니다.
 2. 플러그인 설정에서 Todoist API token을 등록합니다. 토큰은 Todoist의 **Settings → Integrations → Developer**에 있습니다.
-3. 바로 가져오려면 명령 팔레트에서 **Todoist Inbox: Import now**를 실행합니다.
+3. 바로 가져오려면 명령 팔레트에서 **Knowledge Flow: Import now**를 실행합니다.
 
 저장 폴더(`+`)와 템플릿(`x/Templates/Source.md`)의 기본값이 이 vault에 맞춰져 있어 따로 바꿀 필요가 없습니다. vault를 여러 컴퓨터에서 동기화한다면 중복을 막기 위해 한 대에서만 켜세요.
 

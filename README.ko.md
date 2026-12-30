@@ -20,7 +20,15 @@
 
 ### 1. 내 vault 만들기
 
-이 저장소는 공개 템플릿이므로 개인 노트는 **별도 저장소**에 보관합니다. 스크립트가 저장소 생성과 연결을 처리합니다.
+이 저장소는 공개 템플릿이므로 개인 노트는 **별도 저장소**에 보관합니다. 스크립트가 저장소 생성과 연결을 처리합니다. 두 가지 방법 중 하나로 실행하세요.
+
+**clone 없이 바로 실행**: 스크립트가 원하는 폴더에 템플릿을 clone합니다.
+
+```sh
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/tkhwang/tkhwang-ace-vault/main/x/setup.sh)"
+```
+
+**이미 clone한 폴더에서 실행**: 폴더 이름이나 위치도 함께 바꿀 수 있습니다.
 
 ```sh
 git clone https://github.com/tkhwang/tkhwang-ace-vault.git my-vault
@@ -28,15 +36,15 @@ cd my-vault
 ./x/setup.sh
 ```
 
-[GitHub CLI](https://cli.github.com)(`gh`) 로그인이 필요합니다. 저장소 이름과 공개 범위를 물어보며, Enter만 누르면 폴더 이름(`my-vault`)으로 **private** 저장소를 만듭니다. public을 고르면 모든 노트가 공개되니 주의하세요.
+[GitHub CLI](https://cli.github.com)(`gh`) 로그인이 필요합니다. 저장소 이름, 공개 범위, 폴더를 물어본 뒤 요약을 보여 주고, 확인을 받아야 변경을 시작합니다. Enter만 누르면 저장소와 같은 이름의 폴더에 **private** 저장소로 만듭니다. public을 고르면 모든 노트가 공개되니 주의하세요.
 
-`gh`가 없다면 빈 저장소를 직접 만든 뒤 `./x/setup.sh <저장소-URL>`을 실행하세요.
+`gh`가 없다면 빈 저장소를 직접 만든 뒤 `./x/setup.sh <저장소-URL>`을 실행하거나, `bash -c` 명령 끝에 `setup <저장소-URL>`을 붙이세요.
 
 템플릿은 `upstream`으로 남고, 노트가 템플릿 저장소로 올라가지 않도록 `upstream` push는 막아 둡니다.
 
 ### 2. Obsidian에서 열기
 
-**Open folder as vault**를 누르고 `my-vault` 폴더를 선택합니다. 새 노트 위치(`+`), 데일리 노트, 템플릿, 첨부 파일 폴더는 이미 설정되어 있습니다.
+**Open folder as vault**를 누르고 내 vault 폴더를 선택합니다. 새 노트 위치(`+`), 데일리 노트, 템플릿, 첨부 파일 폴더는 이미 설정되어 있습니다.
 
 ### 3. AI 연결하기
 

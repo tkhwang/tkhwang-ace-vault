@@ -14,7 +14,7 @@
 1. Get this repo and open it in Obsidian with **Open folder as vault**.
 2. Describe yourself in `AI/me.md`.
 3. Collect new notes in `+` and sort them later.
-4. (Optional) Use the [Todoist Inbox plugin](#todoist-inbox-sync-optional) to bring links saved in Todoist into `+`.
+4. (Optional) Use the [Knowledge Flow plugin](#knowledge-flow-sync-optional) to bring links saved in Todoist into `+`.
 
 ## Setup
 
@@ -86,9 +86,9 @@ The last three are copied from [obsidianmd/obsidian-skills](https://github.com/o
 - `defuddle`: extracts clean Markdown from web pages
 - `knap`: turns JSON or CSV data into notes with a template
 
-## Todoist Inbox sync (optional)
+## Knowledge Flow sync (optional)
 
-[obsidian-todoist-inbox](https://github.com/tkhwang/obsidian-todoist-inbox) is a plugin that turns links saved in your Todoist Inbox into Obsidian notes. Share a paper, video or article to Todoist from your phone, and each task becomes a note in `+`.
+[knowledge-flow](https://github.com/tkhwang/knowledge-flow) is a plugin that turns links saved in your Todoist Inbox into Obsidian notes. Share a paper, video or article to Todoist from your phone, and each task becomes a note in `+`.
 
 - It **only reads** Todoist. It never completes or edits your tasks.
 - It skips tasks without a link and projects other than the Inbox.
@@ -97,15 +97,15 @@ The last three are copied from [obsidianmd/obsidian-skills](https://github.com/o
 **Install** (desktop only; requires Obsidian 1.11.4 or later, Node.js and pnpm)
 
 ```sh
-git clone https://github.com/tkhwang/obsidian-todoist-inbox.git
-cd obsidian-todoist-inbox
+git clone https://github.com/tkhwang/knowledge-flow.git
+cd knowledge-flow
 pnpm install
 pnpm local <path-to-my-vault>
 ```
 
-1. Reopen Obsidian and enable **Todoist Inbox** under **Settings → Community plugins**.
+1. Reopen Obsidian and enable **Knowledge Flow** under **Settings → Community plugins**.
 2. Add your Todoist API token in the plugin settings. You can find it in Todoist under **Settings → Integrations → Developer**.
-3. To import right away, run **Todoist Inbox: Import now** from the command palette.
+3. To import right away, run **Knowledge Flow: Import now** from the command palette.
 
 The default note folder (`+`) and template (`x/Templates/Source.md`) already match this vault. If you sync the vault across computers, enable the plugin on only one of them to avoid duplicates.
 

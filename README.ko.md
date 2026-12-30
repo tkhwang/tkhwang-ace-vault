@@ -65,6 +65,27 @@ cd my-vault
 
 자세한 사용법은 [How This Vault Works](<x/How This Vault Works.md>)에 있습니다.
 
+## AI 스킬
+
+스킬은 `AI/Skills`에 있습니다. Claude Code가 자동으로 인식하므로 말로 요청하거나 `/daily-brief` 같은 슬래시 명령으로 실행하면 됩니다.
+
+| 스킬 | 하는 일 |
+|---|---|
+| `daily-brief` | 오늘 노트, 진행 중인 일, 남은 할 일로 아침 브리핑 |
+| `daily-log` | 오늘 데일리 노트에 시각과 함께 한 줄 기록 |
+| `chronicler` | 대화를 그대로 `AI/History`에 저장 |
+| `janitor` | 빠진 frontmatter, 깨진 링크, 고립된 노트, 정리할 inbox 노트 보고 |
+| `obsidian-markdown` | 위키링크, 임베드, 콜아웃, 속성을 써서 노트 작성 |
+| `obsidian-bases` | Bases(`.base`) 생성과 편집 |
+| `json-canvas` | Canvas(`.canvas`) 생성과 편집 |
+
+표의 마지막 3개는 [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)에서 복사했습니다. 원본 저장소에는 스킬이 4개 더 있지만 별도 설정이 필요해 넣지 않았습니다. 필요하면 [`plugins/obsidian/skills`](https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills)에서 해당 폴더를 `AI/Skills`로 복사하세요.
+
+- `obsidian-cli`: 실행 중인 Obsidian 앱 조작
+- `obsidian-headless`: 앱 없이 Obsidian Sync와 Publish 실행 (구독 필요)
+- `defuddle`: 웹 페이지에서 본문만 Markdown으로 추출
+- `knap`: JSON·CSV 데이터를 템플릿에 넣어 노트 생성
+
 ## Todoist Inbox 연동 (선택)
 
 [obsidian-todoist-inbox](https://github.com/tkhwang/obsidian-todoist-inbox)는 Todoist Inbox에 저장한 링크를 Obsidian 노트로 만드는 플러그인입니다. 휴대폰에서 논문, 영상, 글을 Todoist로 공유해 두면 `+`에 작업마다 노트가 하나씩 생깁니다.
@@ -97,4 +118,4 @@ git merge upstream/main
 
 ## 출처와 라이선스
 
-[ptheta/vault-template](https://github.com/ptheta/vault-template)에서 시작했습니다. ACE 폴더 구조와 AI 3계층 모델은 Nick Milo의 Linking Your Thinking에서 가져왔습니다. 라이선스는 [MIT](LICENSE)입니다.
+[ptheta/vault-template](https://github.com/ptheta/vault-template)에서 시작했습니다. ACE 폴더 구조와 AI 3계층 모델은 Nick Milo의 Linking Your Thinking에서 가져왔습니다. 기본 포함된 Obsidian 스킬은 [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)([MIT](AI/Skills/LICENSE-obsidian-skills.txt))에서 가져왔습니다. 라이선스는 [MIT](LICENSE)입니다.

@@ -65,6 +65,27 @@ For another AI tool, have it read `me.md`, `MI.md`, `Vault Map.md` and `Skill Ma
 
 See [How This Vault Works](<x/How This Vault Works.md>) for the full manual.
 
+## AI skills
+
+Skills live in `AI/Skills`. Claude Code picks them up automatically: just ask, or type a slash command such as `/daily-brief`.
+
+| Skill | What it does |
+|---|---|
+| `daily-brief` | Morning brief from today's note, active efforts and unfinished tasks |
+| `daily-log` | Adds a timestamped line to today's daily note |
+| `chronicler` | Saves the conversation word for word to `AI/History` |
+| `janitor` | Reports missing frontmatter, dead links, orphan notes and inbox items to sort |
+| `obsidian-markdown` | Writes notes with wikilinks, embeds, callouts and properties |
+| `obsidian-bases` | Creates and edits Bases (`.base`) |
+| `json-canvas` | Creates and edits Canvas files (`.canvas`) |
+
+The last three are copied from [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills). That repo has four more, left out because they need extra setup. To add one, copy its folder from [`plugins/obsidian/skills`](https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills) into `AI/Skills`:
+
+- `obsidian-cli`: controls the running Obsidian app
+- `obsidian-headless`: runs Obsidian Sync and Publish without the app (subscription required)
+- `defuddle`: extracts clean Markdown from web pages
+- `knap`: turns JSON or CSV data into notes with a template
+
 ## Todoist Inbox sync (optional)
 
 [obsidian-todoist-inbox](https://github.com/tkhwang/obsidian-todoist-inbox) is a plugin that turns links saved in your Todoist Inbox into Obsidian notes. Share a paper, video or article to Todoist from your phone, and each task becomes a note in `+`.
@@ -97,4 +118,4 @@ git merge upstream/main
 
 ## Credits and license
 
-Started from [ptheta/vault-template](https://github.com/ptheta/vault-template). The ACE folders and the three-layer AI model come from Nick Milo's Linking Your Thinking. Licensed under [MIT](LICENSE).
+Started from [ptheta/vault-template](https://github.com/ptheta/vault-template). The ACE folders and the three-layer AI model come from Nick Milo's Linking Your Thinking. The bundled Obsidian skills come from [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) ([MIT](AI/Skills/LICENSE-obsidian-skills.txt)). Licensed under [MIT](LICENSE).

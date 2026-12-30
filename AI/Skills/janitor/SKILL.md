@@ -14,6 +14,7 @@ Keep the vault healthy without changing my ideas.
 
 ## Steps
 1. Report (do not fix) notes missing frontmatter, dead wikilinks, orphan notes with no inbound links.
+   Skip `AI/Skills/`: skill files contain example links and use their own frontmatter.
 2. For each note in `+/`, suggest a destination folder and a one-line reason.
 3. Flag anything in `Efforts/On/` untouched for 30+ days as a candidate for `Simmering`.
 4. Only make changes I approve.

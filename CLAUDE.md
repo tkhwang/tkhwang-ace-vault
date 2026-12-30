@@ -14,9 +14,9 @@ pulled in below; another AI tool pointed at this vault gets its own stub that do
 
 - **Skills**: `.claude/skills` is a symlink to `AI/Skills`, so each `AI/Skills/<name>/SKILL.md` is
   also a slash command here. Edit the skill in `AI/Skills/`, never a copy.
-- **Git**: if the vault is a git repo, don't commit unless asked. When asked, commit and push in one
-  go. `.obsidian/` churns on its own; fold it into whatever else is pending rather than making
-  separate "Obsidian defaults" commits.
+- **Git**: if the vault is a git repo, don't commit unless asked. Being asked to commit is not being
+  asked to push: ask separately before every push. `.obsidian/` churns on its own; fold it into
+  whatever else is pending rather than making separate "Obsidian defaults" commits.
 - **Working directory**: sessions usually start at the vault root. If it has moved, use absolute
   paths under the vault rather than relative ones.
 - **Obsidian is often open** while you work. Editing notes on disk is fine, it picks changes up, but

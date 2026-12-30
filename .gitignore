@@ -1,9 +1,34 @@
 # Obsidian per-device state
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
+.obsidian/workspaces.json
 .obsidian/cache
 .trash/
 
-# OS noise
+# Personal look: theme and fonts (remove these lines in a private vault to track them)
+.obsidian/appearance.json
+.obsidian/themes/
+
+# Obsidian plugin settings: may hold API tokens (e.g. Todoist)
+.obsidian/plugins/*/data.json
+
+# Conflict copies left by file-sync tools (Syncthing, Dropbox)
+*.sync-conflict-*
+*(conflicted copy*
+
+# macOS
 .DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+.DocumentRevisions-V100
+.VolumeIcon.icns
+.apdisk
+*.icloud
+
+# Windows
 Thumbs.db

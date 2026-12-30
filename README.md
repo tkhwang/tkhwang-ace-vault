@@ -1,4 +1,4 @@
-# vault-template
+# tkhwang-ace-vault
 
 A starter Obsidian vault built for working with an AI coding agent (Claude Code, or any tool that
 can read a folder of markdown). It combines two ideas from Nick Milo's Linking Your Thinking work:
@@ -16,6 +16,33 @@ touching a single note.
 This repo contains **structure only**: folders, templates, the translation-layer manuals with
 placeholders, four example skills, and a manual describing how it's meant to be used. There are no
 notes in it. Start at `x/How This Vault Works.md`.
+
+Based on [ptheta/vault-template](https://github.com/ptheta/vault-template) (MIT), imported unmodified
+in the first commit; everything after that commit is specific to this repo.
+
+## Template and personal vault
+
+This repo is public and holds only the template. Keep your own notes in a separate **private** repo
+that tracks this one as `upstream`:
+
+```sh
+git clone https://github.com/tkhwang/tkhwang-ace-vault.git my-vault
+cd my-vault
+git remote rename origin upstream
+git remote set-url --push upstream DISABLED   # never push notes to the public repo
+git remote add origin <your-private-repo-url>
+git push -u origin main
+```
+
+Pull in template updates with:
+
+```sh
+git fetch upstream
+git merge upstream/main
+```
+
+Changes flow one way, template to personal vault. Plugin settings (`.obsidian/plugins/*/data.json`)
+are ignored by git because they can hold API tokens, so set plugins up again on each device.
 
 ## Layout
 
@@ -52,7 +79,7 @@ notes in it. Start at `x/How This Vault Works.md`.
 
 ## Adopting it
 
-1. Clone, open the folder as a vault in Obsidian.
+1. Set up a private copy as above, open the folder as a vault in Obsidian.
 2. Fill in `AI/me.md`. It has prompts. This is the file that matters most; everything else is
    generic until it's done.
 3. Read `AI/MI.md` and change any rule you disagree with.
@@ -65,6 +92,8 @@ The `.claude/skills` symlink needs a filesystem that supports symlinks. On Windo
 copy `AI/Skills` to `.claude/skills` instead, or configure the skills path in your tool.
 
 ## Credits
+
+This repo starts from [ptheta/vault-template](https://github.com/ptheta/vault-template).
 
 The folder framework and the three-layer model are Nick Milo's (Linking Your Thinking; the free
 *Ideaverse for Obsidian* vault is the canonical ACE example). The `SKILL.md` format follows

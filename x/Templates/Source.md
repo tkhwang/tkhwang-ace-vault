@@ -3,7 +3,7 @@ created: {{date:YYYY-MM-DD}}
 type: source
 author: 
 url: 
-kind: book | article | video | podcast | course
+kind: paper | book | article | repo | video | podcast | course
 ---
 # {{title}}
 

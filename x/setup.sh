@@ -48,7 +48,7 @@ else
   read -r -p "Repo name [$default]: " name || die "no input. Nothing was changed."
   name="${name:-$default}"
   [[ "$name" =~ ^([A-Za-z0-9-]+/)?[A-Za-z0-9._-]+$ ]] || die "invalid repo name: $name"
-  ! gh repo view "$name" --json name >/dev/null 2>&1 || die "repo '$name' already exists. Nothing was changed."
+  ! gh repo view --json name -- "$name" >/dev/null 2>&1 || die "repo '$name' already exists. Nothing was changed."
 
   read -r -p "Visibility, private or public [private]: " visibility || die "no input. Nothing was changed."
   case "$visibility" in
@@ -71,7 +71,7 @@ git remote set-url --push upstream DISABLED # never push notes to the public rep
 if [ -n "$url" ]; then
   git remote add origin "$url"
 else
-  gh repo create "$name" "--$visibility" --source=. --remote=origin
+  gh repo create "--$visibility" --source=. --remote=origin -- "$name"
 fi
 git push -u origin main || die "push failed. Fix the cause, then run: git push -u origin main"
 

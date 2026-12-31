@@ -1,7 +1,7 @@
 <p align="center"><a href="./README.md">English</a> | 한국어</p>
 
 <p align="center">
-  <img src="./x/Attachments/readme-hero-ko.svg" width="100%" alt="tkhwang-ace-vault, AI와 함께 쓰는 Obsidian vault 템플릿: Todoist에 저장한 링크를 Obsidian vault의 + inbox로 가져오고, Atlas(지식), Calendar(시간), Efforts(실행)로 정리합니다. AI 폴더에는 AI가 따를 규칙이 있습니다.">
+  <img src="./x/attachments/readme-hero-ko.svg" width="100%" alt="tkhwang-ace-vault, AI와 함께 쓰는 Obsidian vault 템플릿: Todoist에 저장한 링크를 Obsidian vault의 + inbox로 가져오고, Atlas(지식), Calendar(시간), Efforts(실행)로 정리합니다. AI 폴더에는 AI가 따를 규칙이 있습니다.">
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 ## TL;DR
 
 1. 이 저장소를 받아 Obsidian에서 **Open folder as vault**로 엽니다.
-2. `AI/me.md`에 내 소개를 채웁니다.
+2. `ai/me.md`에 내 소개를 채웁니다.
 3. 새 노트는 `+`에 쌓고, 나중에 정리합니다.
 4. (선택) [Todoist Inbox 플러그인](#todoist-inbox-연동-선택)으로 Todoist에 저장한 링크를 `+`로 가져옵니다.
 
@@ -48,38 +48,38 @@ cd my-vault
 
 ### 3. AI 연결하기
 
-`AI/me.md`의 `[ ]` 항목을 채운 뒤 vault 폴더에서 Claude Code를 실행합니다. `CLAUDE.md`가 `AI/`의 규칙을 자동으로 불러옵니다.
+`ai/me.md`의 `[ ]` 항목을 채운 뒤 vault 폴더에서 Claude Code를 실행합니다. `CLAUDE.md`가 `ai/`의 규칙을 자동으로 불러옵니다.
 
-다른 AI 도구를 쓴다면 `AI/`의 `me.md`, `MI.md`, `Vault Map.md`, `Skill Map.md`를 읽게 하면 됩니다.
+다른 AI 도구를 쓴다면 `ai/`의 `me.md`, `mi.md`, `vault-map.md`, `skill-map.md`를 읽게 하면 됩니다.
 
 ## 폴더 구조
 
 | 폴더 | 용도 |
 |---|---|
 | `+` | inbox. 아직 정리하지 않은 노트 |
-| `Atlas` | 지식. 내 생각, 읽은 자료, 주제별 지도 |
-| `Calendar` | 시간. 데일리 노트와 저널 |
-| `Efforts` | 실행. 진행 중이거나 보류한 일 |
-| `AI` | AI에게 알려줄 내 정보, 규칙, 스킬 |
+| `atlas` | 지식. 내 생각, 읽은 자료, 주제별 지도 |
+| `calendar` | 시간. 데일리 노트와 저널 |
+| `efforts` | 실행. 진행 중이거나 보류한 일 |
+| `ai` | AI에게 알려줄 내 정보, 규칙, 스킬 |
 | `x` | 템플릿, 첨부 파일, 사용 설명서 |
 
-자세한 사용법은 [How This Vault Works](<x/How This Vault Works.md>)에 있습니다.
+자세한 사용법은 [How This Vault Works](<x/how-this-vault-works.md>)에 있습니다.
 
 ## AI 스킬
 
-스킬은 `AI/Skills`에 있습니다. Claude Code가 자동으로 인식하므로 말로 요청하거나 `/daily-brief` 같은 슬래시 명령으로 실행하면 됩니다.
+스킬은 `ai/skills`에 있습니다. Claude Code가 자동으로 인식하므로 말로 요청하거나 `/daily-brief` 같은 슬래시 명령으로 실행하면 됩니다.
 
 | 스킬 | 하는 일 |
 |---|---|
 | `daily-brief` | 오늘 노트, 진행 중인 일, 남은 할 일로 아침 브리핑 |
 | `daily-log` | 오늘 데일리 노트에 시각과 함께 한 줄 기록 |
-| `chronicler` | 대화를 그대로 `AI/History`에 저장 |
+| `chronicler` | 대화를 그대로 `ai/history`에 저장 |
 | `janitor` | 빠진 frontmatter, 깨진 링크, 고립된 노트, 정리할 inbox 노트 보고 |
 | `obsidian-markdown` | 위키링크, 임베드, 콜아웃, 속성을 써서 노트 작성 |
 | `obsidian-bases` | Bases(`.base`) 생성과 편집 |
 | `json-canvas` | Canvas(`.canvas`) 생성과 편집 |
 
-표의 마지막 3개는 [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)에서 복사했습니다. 원본 저장소에는 스킬이 4개 더 있지만 별도 설정이 필요해 넣지 않았습니다. 필요하면 [`plugins/obsidian/skills`](https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills)에서 해당 폴더를 `AI/Skills`로 복사하세요.
+표의 마지막 3개는 [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)에서 복사했습니다. 원본 저장소에는 스킬이 4개 더 있지만 별도 설정이 필요해 넣지 않았습니다. 필요하면 [`plugins/obsidian/skills`](https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills)에서 해당 폴더를 `ai/skills`로 복사하세요.
 
 - `obsidian-cli`: 실행 중인 Obsidian 앱 조작
 - `obsidian-headless`: 앱 없이 Obsidian Sync와 Publish 실행 (구독 필요)
@@ -107,7 +107,7 @@ pnpm local <my-vault-경로>
 2. 플러그인 설정에서 Todoist API token을 등록합니다. 토큰은 Todoist의 **Settings → Integrations → Developer**에 있습니다.
 3. 바로 가져오려면 명령 팔레트에서 **Todoist Inbox: Import now**를 실행합니다.
 
-저장 폴더(`+`)와 템플릿(`x/Templates/Source.md`)의 기본값이 이 vault에 맞춰져 있어 따로 바꿀 필요가 없습니다. vault를 여러 컴퓨터에서 동기화한다면 중복을 막기 위해 한 대에서만 켜세요.
+저장 폴더(`+`)의 기본값은 이 vault에 맞춰져 있습니다. 템플릿 경로는 플러그인 설정에서 `x/templates/source.md`로 지정하세요(대소문자 구분). vault를 여러 컴퓨터에서 동기화한다면 중복을 막기 위해 한 대에서만 켜세요.
 
 ## 템플릿 업데이트 받기
 
@@ -118,4 +118,4 @@ git merge upstream/main
 
 ## 출처와 라이선스
 
-[ptheta/vault-template](https://github.com/ptheta/vault-template)에서 시작했습니다. ACE 폴더 구조와 AI 3계층 모델은 Nick Milo의 Linking Your Thinking에서 가져왔습니다. 기본 포함된 Obsidian 스킬은 [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)([MIT](AI/Skills/LICENSE-obsidian-skills.txt))에서 가져왔습니다. 라이선스는 [MIT](LICENSE)입니다.
+[ptheta/vault-template](https://github.com/ptheta/vault-template)에서 시작했습니다. ACE 폴더 구조와 AI 3계층 모델은 Nick Milo의 Linking Your Thinking에서 가져왔습니다. 기본 포함된 Obsidian 스킬은 [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)([MIT](ai/skills/LICENSE-obsidian-skills.txt))에서 가져왔습니다. 라이선스는 [MIT](LICENSE)입니다.

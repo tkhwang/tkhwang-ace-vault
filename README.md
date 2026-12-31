@@ -1,7 +1,7 @@
 <p align="center">English | <a href="./README.ko.md">한국어</a></p>
 
 <p align="center">
-  <img src="./x/Attachments/readme-hero-en.svg" width="100%" alt="tkhwang-ace-vault, an Obsidian vault template for working with AI: links saved in Todoist are imported into the + inbox of the Obsidian vault, then sorted into Atlas (knowledge), Calendar (time) and Efforts (action). The AI folder holds the rules an AI agent follows.">
+  <img src="./x/attachments/readme-hero-en.svg" width="100%" alt="tkhwang-ace-vault, an Obsidian vault template for working with AI: links saved in Todoist are imported into the + inbox of the Obsidian vault, then sorted into Atlas (knowledge), Calendar (time) and Efforts (action). The AI folder holds the rules an AI agent follows.">
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 ## TL;DR
 
 1. Get this repo and open it in Obsidian with **Open folder as vault**.
-2. Describe yourself in `AI/me.md`.
+2. Describe yourself in `ai/me.md`.
 3. Collect new notes in `+` and sort them later.
 4. (Optional) Use the [Todoist Inbox plugin](#todoist-inbox-sync-optional) to bring links saved in Todoist into `+`.
 
@@ -48,38 +48,38 @@ Choose **Open folder as vault** and select your vault folder. The new-note locat
 
 ### 3. Connect your AI
 
-Fill in the `[ ]` prompts in `AI/me.md`, then run Claude Code in the vault folder. `CLAUDE.md` loads the rules in `AI/` automatically.
+Fill in the `[ ]` prompts in `ai/me.md`, then run Claude Code in the vault folder. `CLAUDE.md` loads the rules in `ai/` automatically.
 
-For another AI tool, have it read `me.md`, `MI.md`, `Vault Map.md` and `Skill Map.md` in `AI/`.
+For another AI tool, have it read `me.md`, `mi.md`, `vault-map.md` and `skill-map.md` in `ai/`.
 
 ## Folders
 
 | Folder | Purpose |
 |---|---|
 | `+` | Inbox: notes you haven't sorted yet |
-| `Atlas` | Knowledge: your ideas, sources you've read, topic maps |
-| `Calendar` | Time: daily notes and journal |
-| `Efforts` | Action: work in progress or on hold |
-| `AI` | What the AI should know: about you, rules, skills |
+| `atlas` | Knowledge: your ideas, sources you've read, topic maps |
+| `calendar` | Time: daily notes and journal |
+| `efforts` | Action: work in progress or on hold |
+| `ai` | What the AI should know: about you, rules, skills |
 | `x` | Templates, attachments, the manual |
 
-See [How This Vault Works](<x/How This Vault Works.md>) for the full manual.
+See [How This Vault Works](<x/how-this-vault-works.md>) for the full manual.
 
 ## AI skills
 
-Skills live in `AI/Skills`. Claude Code picks them up automatically: just ask, or type a slash command such as `/daily-brief`.
+Skills live in `ai/skills`. Claude Code picks them up automatically: just ask, or type a slash command such as `/daily-brief`.
 
 | Skill | What it does |
 |---|---|
 | `daily-brief` | Morning brief from today's note, active efforts and unfinished tasks |
 | `daily-log` | Adds a timestamped line to today's daily note |
-| `chronicler` | Saves the conversation word for word to `AI/History` |
+| `chronicler` | Saves the conversation word for word to `ai/history` |
 | `janitor` | Reports missing frontmatter, dead links, orphan notes and inbox items to sort |
 | `obsidian-markdown` | Writes notes with wikilinks, embeds, callouts and properties |
 | `obsidian-bases` | Creates and edits Bases (`.base`) |
 | `json-canvas` | Creates and edits Canvas files (`.canvas`) |
 
-The last three are copied from [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills). That repo has four more, left out because they need extra setup. To add one, copy its folder from [`plugins/obsidian/skills`](https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills) into `AI/Skills`:
+The last three are copied from [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills). That repo has four more, left out because they need extra setup. To add one, copy its folder from [`plugins/obsidian/skills`](https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills) into `ai/skills`:
 
 - `obsidian-cli`: controls the running Obsidian app
 - `obsidian-headless`: runs Obsidian Sync and Publish without the app (subscription required)
@@ -107,7 +107,7 @@ pnpm local <path-to-my-vault>
 2. Add your Todoist API token in the plugin settings. You can find it in Todoist under **Settings → Integrations → Developer**.
 3. To import right away, run **Todoist Inbox: Import now** from the command palette.
 
-The default note folder (`+`) and template (`x/Templates/Source.md`) already match this vault. If you sync the vault across computers, enable the plugin on only one of them to avoid duplicates.
+The default note folder (`+`) already matches this vault. Set the template path to `x/templates/source.md` in the plugin settings (it is case-sensitive). If you sync the vault across computers, enable the plugin on only one of them to avoid duplicates.
 
 ## Getting template updates
 
@@ -118,4 +118,4 @@ git merge upstream/main
 
 ## Credits and license
 
-Started from [ptheta/vault-template](https://github.com/ptheta/vault-template). The ACE folders and the three-layer AI model come from Nick Milo's Linking Your Thinking. The bundled Obsidian skills come from [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) ([MIT](AI/Skills/LICENSE-obsidian-skills.txt)). Licensed under [MIT](LICENSE).
+Started from [ptheta/vault-template](https://github.com/ptheta/vault-template). The ACE folders and the three-layer AI model come from Nick Milo's Linking Your Thinking. The bundled Obsidian skills come from [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) ([MIT](ai/skills/LICENSE-obsidian-skills.txt)). Licensed under [MIT](LICENSE).

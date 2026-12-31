@@ -5,7 +5,7 @@ type: map
 
 > Efforts, not projects: some have no end date. Sort by temperature, not category.
 
-**Short list:** [[Now]]
+**Short list:** [[now|Now]]
 
 ## On 🔥
 <!-- active: what you'd work on today -->
@@ -24,5 +24,5 @@ type: map
 - (none yet)
 
 ---
-Move an effort between sections by moving its file between `Efforts/On|Simmering|Sleeping|Areas`.
+Move an effort between sections by moving its file between `efforts/on|simmering|sleeping|areas`.
 Review this note weekly.

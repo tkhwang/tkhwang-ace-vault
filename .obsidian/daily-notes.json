@@ -1,6 +1,6 @@
 {
-  "folder": "Calendar/Daily",
+  "folder": "calendar/daily",
   "format": "YYYY-MM-DD",
-  "template": "x/Templates/Daily",
+  "template": "x/templates/daily",
   "autorun": false
 }

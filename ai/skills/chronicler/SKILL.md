@@ -1,6 +1,6 @@
 ---
 name: chronicler
-description: 'Save the current conversation verbatim to AI/History. Use for "save this verbatim", "chronicle this".'
+description: 'Save the current conversation verbatim to ai/history. Use for "save this verbatim", "chronicle this".'
 type: skill
 updated: YYYY-MM-DD
 ---
@@ -13,9 +13,9 @@ Preserve a conversation verbatim so it isn't lost when the chat ends.
 - "save this verbatim", "chronicle this"
 
 ## Steps
-1. Write the full conversation so far, unedited, to `AI/History/YYYY-MM-DD <short title>.md`.
+1. Write the full conversation so far, unedited, to `ai/history/YYYY-MM-DD-<short-title>.md`.
 2. Frontmatter: `created`, `source: ai`, `type: history`, plus `about: [[...]]` links to any vault notes discussed.
 3. Add a 2-line summary at the top under `## Summary`; the verbatim text goes under `## Transcript`.
 
 ## Output
-`AI/History/`
+`ai/history/`

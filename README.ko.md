@@ -93,6 +93,7 @@ cd my-vault
 - Todoist는 **읽기만** 합니다. 작업을 완료하거나 수정하지 않습니다.
 - 링크가 없는 작업과 Inbox 밖의 프로젝트는 가져오지 않습니다.
 - Obsidian을 열 때, 그리고 열려 있는 동안 5분마다 가져옵니다.
+- 템플릿을 지정하지 않으면 내장 템플릿을 씁니다. API token을 등록하기 전에 플러그인 설정의 **Template**을 `x/templates/source.md`로 지정하세요(대소문자 구분). 토큰을 등록하면 가져오기가 시작될 수 있고, 이미 가져온 노트는 다시 쓰지 않습니다.
 
 **설치** (데스크톱 전용, Obsidian 1.11.4 이상, Node.js와 pnpm 필요)
 
@@ -107,7 +108,7 @@ pnpm local <my-vault-경로>
 2. 플러그인 설정에서 Todoist API token을 등록합니다. 토큰은 Todoist의 **Settings → Integrations → Developer**에 있습니다.
 3. 바로 가져오려면 명령 팔레트에서 **Todoist Inbox: Import now**를 실행합니다.
 
-저장 폴더(`+`)의 기본값은 이 vault에 맞춰져 있습니다. 템플릿 경로는 플러그인 설정에서 `x/templates/source.md`로 지정하세요(대소문자 구분). vault를 여러 컴퓨터에서 동기화한다면 중복을 막기 위해 한 대에서만 켜세요.
+저장 폴더(`+`)의 기본값은 이 vault에 맞춰져 있습니다. vault를 여러 컴퓨터에서 동기화한다면 중복을 막기 위해 한 대에서만 켜세요.
 
 ## 템플릿 업데이트 받기
 
@@ -115,6 +116,37 @@ pnpm local <my-vault-경로>
 git fetch upstream
 git merge upstream/main
 ```
+
+### 소문자 이름으로 바뀌기 전에 만든 vault
+
+예전에는 파일과 폴더 이름이 `AI/Vault Map.md` 같은 형식이었습니다. vault에 `AI/Vault Map.md`가 있다면 위의 merge 대신 아래 절차를 한 번만 실행하세요. 그러지 않으면 내 노트가 옛 폴더에 남아 AI와 Obsidian 설정이 찾지 못합니다.
+
+1. 모든 변경을 commit하거나 백업하고 Obsidian을 닫습니다.
+2. 폴더와 템플릿 노트의 이름을 먼저 바꾼 뒤 merge합니다. 내 노트도 함께 옮겨지고, Vault Map에 적어 둔 *Current focus*도 유지됩니다.
+
+```sh
+for old in AI/{History,Skills} Atlas/{Dots,Maps,Sources} Calendar/{Daily,Journal} \
+  Efforts/{Areas,On,Simmering,Sleeping} x/{Attachments,Templates} AI Atlas Calendar Efforts \
+  ai/{MI,"Skill Map","Vault Map"}.md atlas/maps/{"Map of Maps",Repos}.md \
+  "atlas/sources/Vault design references.md" calendar/journal/Journal.md efforts/{Efforts,Now}.md \
+  x/templates/{Daily,Dot,Effort,Map,Monthly,Source}.md "x/How This Vault Works.md" Home.md; do
+  new="$(dirname "$old")/$(basename "$old" | tr '[:upper:] ' '[:lower:]-')"
+  git mv "$old" "$old-tmp" && git mv "$old-tmp" "$new"
+done
+git commit -m "Rename to lowercase"
+
+git fetch upstream
+git merge -X find-renames=30% upstream/main
+```
+
+3. 그래도 충돌이 나면 템플릿이 바꾼 줄을 직접 고친 적이 있는 경우입니다. 내 내용을 살리고 경로만 새 소문자 이름으로 맞춘 뒤 commit합니다.
+4. 이름에 공백이 있던 템플릿 노트로 연결된 내 노트의 링크를 고치고, 변경 내용을 확인한 뒤 commit합니다.
+
+```sh
+git ls-files -z '*.md' | xargs -0 perl -pi -e 's/\[\[(Map of Maps|Skill Map|Vault Map|Vault design references|How This Vault Works)(?=([]|#]))/my ($t, $n) = ($1, $2); (my $s = lc $t) =~ tr{ }{-}; "[[$s" . ($n eq "]" ? "|$t" : "")/ge'
+```
+
+직접 만든 노트의 파일 이름은 그대로 두어도 됩니다.
 
 ## 출처와 라이선스
 

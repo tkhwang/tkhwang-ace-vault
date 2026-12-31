@@ -93,6 +93,7 @@ The last three are copied from [obsidianmd/obsidian-skills](https://github.com/o
 - It **only reads** Todoist. It never completes or edits your tasks.
 - It skips tasks without a link and projects other than the Inbox.
 - It imports when Obsidian opens, then every 5 minutes while it stays open.
+- It uses a built-in template until you set one. In the plugin settings, set **Template** to `x/templates/source.md` (case-sensitive) before you add the API token: imports can start once the token is set, and notes already imported are not rewritten.
 
 **Install** (desktop only; requires Obsidian 1.11.4 or later, Node.js and pnpm)
 
@@ -107,7 +108,7 @@ pnpm local <path-to-my-vault>
 2. Add your Todoist API token in the plugin settings. You can find it in Todoist under **Settings → Integrations → Developer**.
 3. To import right away, run **Todoist Inbox: Import now** from the command palette.
 
-The default note folder (`+`) already matches this vault. Set the template path to `x/templates/source.md` in the plugin settings (it is case-sensitive). If you sync the vault across computers, enable the plugin on only one of them to avoid duplicates.
+The default note folder (`+`) already matches this vault. If you sync the vault across computers, enable the plugin on only one of them to avoid duplicates.
 
 ## Getting template updates
 
@@ -115,6 +116,37 @@ The default note folder (`+`) already matches this vault. Set the template path 
 git fetch upstream
 git merge upstream/main
 ```
+
+### Vaults created before the lowercase rename
+
+Files and folders used to have names like `AI/Vault Map.md`. If your vault still has an `AI/Vault Map.md`, do this once instead of the plain merge above. Otherwise your own notes stay in the old folders, where the AI and Obsidian settings no longer look.
+
+1. Commit or back up everything and close Obsidian.
+2. Rename the folders and template notes first, then merge. Your notes move along, and the *Current focus* you wrote in the Vault Map is kept.
+
+```sh
+for old in AI/{History,Skills} Atlas/{Dots,Maps,Sources} Calendar/{Daily,Journal} \
+  Efforts/{Areas,On,Simmering,Sleeping} x/{Attachments,Templates} AI Atlas Calendar Efforts \
+  ai/{MI,"Skill Map","Vault Map"}.md atlas/maps/{"Map of Maps",Repos}.md \
+  "atlas/sources/Vault design references.md" calendar/journal/Journal.md efforts/{Efforts,Now}.md \
+  x/templates/{Daily,Dot,Effort,Map,Monthly,Source}.md "x/How This Vault Works.md" Home.md; do
+  new="$(dirname "$old")/$(basename "$old" | tr '[:upper:] ' '[:lower:]-')"
+  git mv "$old" "$old-tmp" && git mv "$old-tmp" "$new"
+done
+git commit -m "Rename to lowercase"
+
+git fetch upstream
+git merge -X find-renames=30% upstream/main
+```
+
+3. If Git still reports a conflict, you edited a line the template also changed. Keep your text with the new lowercase paths, then commit.
+4. Update links in your own notes to template notes whose names had spaces, then review the change and commit it.
+
+```sh
+git ls-files -z '*.md' | xargs -0 perl -pi -e 's/\[\[(Map of Maps|Skill Map|Vault Map|Vault design references|How This Vault Works)(?=([]|#]))/my ($t, $n) = ($1, $2); (my $s = lc $t) =~ tr{ }{-}; "[[$s" . ($n eq "]" ? "|$t" : "")/ge'
+```
+
+Your own notes keep their file names; renaming them is optional.
 
 ## Credits and license
 

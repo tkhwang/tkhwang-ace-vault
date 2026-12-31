@@ -13,7 +13,6 @@ type: map
 
 ## Calendar (time)
 - Today: open via the Daily Notes ribbon icon, or the command palette, "Open today's daily note"
-- [[journal|Journal]]
 
 ## Efforts (action)
 - [[now|Now]], the short list

@@ -15,6 +15,9 @@ updated: YYYY-MM-DD
 
 ## Where things are
 
+You may read every note in this vault; nothing is hidden from you. *Read when* is there to save time,
+not to restrict access.
+
 | Folder | Holds | Read when |
 |---|---|---|
 | `+/` | Inbox, unprocessed captures | asked to process the inbox |
@@ -22,7 +25,6 @@ updated: YYYY-MM-DD
 | `atlas/dots/` | My atomic ideas, in my words | asked what I think about X |
 | `atlas/sources/` | Other people's material: books, articles, videos, highlights | asked about something I read or watched |
 | `calendar/daily/` | Daily notes, `YYYY-MM-DD.md` | asked about a date, or for a daily brief or log |
-| `calendar/journal/` | Private reflection | **never, unless explicitly asked** |
 | `efforts/on/` | Active efforts, including ongoing responsibilities with no end date | asked what I'm working on |
 | `efforts/simmering/` | Paused, still warm | asked about the backlog or what's next |
 | `efforts/sleeping/` | Parked indefinitely | rarely |

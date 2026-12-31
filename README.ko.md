@@ -52,6 +52,8 @@ cd my-vault
 
 `ai/me.md`의 `[ ]` 항목을 채운 뒤 vault 폴더에서 Claude Code를 실행합니다. `CLAUDE.md`가 `ai/`의 규칙을 자동으로 불러옵니다.
 
+**vault의 모든 노트는 AI가 읽을 수 있다고 생각하세요.** AI에게 숨기는 폴더는 없으므로, 보이고 싶지 않은 내용은 vault 밖에 보관하세요.
+
 다른 AI 도구를 쓴다면 `ai/`의 `me.md`와 `rules.md`를 읽게 하면 됩니다.
 
 ## 폴더 구조
@@ -60,7 +62,7 @@ cd my-vault
 |---|---|
 | `+` | inbox. 아직 정리하지 않은 노트 |
 | `atlas` | 지식. 내 생각, 읽은 자료, 주제별 지도 |
-| `calendar` | 시간. 데일리 노트와 저널 |
+| `calendar` | 시간. 데일리 노트 |
 | `efforts` | 실행. 진행 중이거나 보류한 일 |
 | `ai` | AI에게 알려줄 내 정보, 규칙, 스킬 |
 | `x` | 템플릿, 첨부 파일, 사용 설명서 |
@@ -125,7 +127,8 @@ git merge upstream/main
 
 1. 직접 만든 노트를 `efforts/areas/`에서 `efforts/on/`이나 `efforts/simmering/`으로, `atlas/maps/`에서 `atlas/`로 옮깁니다.
 2. `ai/mi.md`, `ai/vault-map.md`, `ai/skill-map.md`는 `ai/rules.md` 하나로 합쳐졌습니다. 직접 고친 적이 있다면 충돌이 날 수 있습니다. 내 규칙은 `ai/rules.md`로, *Current focus*는 `efforts/now.md`로 옮긴 뒤 옛 파일을 `git rm`으로 지웁니다. Git이 이미 `atlas/`로 옮긴 지도 노트를 충돌로 표시하면 `git add`만 하면 됩니다.
-3. 옛 파일로 연결된 링크를 새 파일로 바꾸고, 변경 내용을 확인한 뒤 commit합니다.
+3. `calendar/journal/`은 더 이상 AI가 읽지 않는 폴더가 아닙니다. **다음 AI 세션을 시작하기 전에** 보이고 싶지 않은 글은 vault 밖으로, 나머지는 `calendar/daily/` 등 맞는 곳으로 옮기세요.
+4. 옛 파일로 연결된 링크를 새 파일로 바꾸고, 변경 내용을 확인한 뒤 commit합니다.
 
 ```sh
 git ls-files -z '*.md' | xargs -0 perl -pi -e 's/\[\[(mi|skill-map|vault-map)(?=[]|#])/[[rules/gi'
@@ -154,7 +157,7 @@ git fetch upstream
 git merge -X find-renames=30% upstream/main
 ```
 
-3. `ai/mi.md`, `ai/vault-map.md`, `ai/skill-map.md`는 고친 적이 없어도 충돌로 표시됩니다. 바로 위 절차대로 정리하세요. 그 밖의 충돌은 템플릿이 바꾼 줄을 직접 고친 적이 있는 경우입니다. 내 내용을 살리고 경로만 새 소문자 이름으로 맞춘 뒤 commit합니다.
+3. `ai/mi.md`, `ai/vault-map.md`, `ai/skill-map.md`는 고친 적이 없어도 충돌로 표시됩니다. 바로 위 절차대로 정리하세요. `calendar/journal/journal.md`도 충돌하니 `git rm`으로 지웁니다. 그 밖의 충돌은 템플릿이 바꾼 줄을 직접 고친 적이 있는 경우입니다. 내 내용을 살리고 경로만 새 소문자 이름으로 맞춘 뒤 commit합니다.
 4. 이름에 공백이 있던 템플릿 노트로 연결된 내 노트의 링크를 고칩니다. 이어서 바로 위 절차의 링크 변경 명령을 실행하고(이미 했더라도 다시), 변경 내용을 확인한 뒤 commit합니다.
 
 ```sh

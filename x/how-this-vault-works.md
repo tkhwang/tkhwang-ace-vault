@@ -21,7 +21,7 @@ Five top-level folders. `+` sorts to the top, `x` to the bottom; ACE sits in the
 |---|---|---|---|
 | `+` | inbox | | Anything new that hasn't been placed yet |
 | `atlas` | **knowledge** | *Where would you like to go?* | Ideas (`dots`), other people's material (`sources`) |
-| `calendar` | **time** | *What's on your mind?* | Daily notes, journal |
+| `calendar` | **time** | *What's on your mind?* | Daily notes |
 | `efforts` | **action** | *What can you work on?* | Things you're doing, sorted by temperature |
 | `ai` | interface | | Maps and manuals for AI; AI-generated output |
 | `x` | extras | | Templates, attachments, this manual |
@@ -38,7 +38,6 @@ Five top-level folders. `+` sorts to the top, `x` to the bottom; ACE sits in the
 - **`daily/`**: one note per day, `YYYY-MM-DD.md`, from the Daily template. Sections: Brief, Log,
   Tasks, Reflection. This is where interstitial notes, meeting jottings and quick captures go during
   the day.
-- **`journal/`**: private, longer reflection. AI is told not to read it.
 - **Granularity is yours.** Daily notes are the default, but a page per week or per month works just
   as well; `calendar` only cares that notes are organised by time. The Periodic Notes community
   plugin handles any mix: point each granularity at its own folder (`calendar/monthly`, format
@@ -84,11 +83,13 @@ Prune Now so the AI knows what matters this week.
 │  Translation   ai/  me · rules · skills      │  yours, portable
 │  layer                                       │
 ├──────────────────────────────────────────────┤
-│  Ideaverse     Atlas · Calendar · Efforts    │  private, unchanged
+│  Ideaverse     Atlas · Calendar · Efforts    │  yours, unchanged
 └──────────────────────────────────────────────┘
 ```
 
 - **Ideaverse**: your notes. Nothing about the AI setup lives in here.
+  **Assume AI can read every note.** No folder is hidden from it, so keep anything you don't want AI
+  to see (passwords, private writing) outside the vault.
 - **Translation layer** (`ai/`): plain-markdown instructions any model can read.
   - [[me]]: who you are and how you want AI to work with you
   - [[rules|Rules]]: where things are and when to read them, frontmatter, naming, what not to touch

@@ -44,5 +44,4 @@ updated: YYYY-MM-DD
   keyboard you use for SSH, anything you've had to explain twice.]
 
 ## Things not to touch
-- `calendar/journal`: private, read-only unless I explicitly ask.
-- [Anything else.]
+- [Anything AI may read but must not change.]

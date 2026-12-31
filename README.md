@@ -52,6 +52,8 @@ Choose **Open folder as vault** and select your vault folder. The new-note locat
 
 Fill in the `[ ]` prompts in `ai/me.md`, then run Claude Code in the vault folder. `CLAUDE.md` loads the rules in `ai/` automatically.
 
+**Assume AI can read every note in the vault.** No folder is hidden from it, so keep anything you don't want AI to see outside the vault.
+
 For another AI tool, have it read `me.md` and `rules.md` in `ai/`.
 
 ## Folders
@@ -60,7 +62,7 @@ For another AI tool, have it read `me.md` and `rules.md` in `ai/`.
 |---|---|
 | `+` | Inbox: notes you haven't sorted yet |
 | `atlas` | Knowledge: your ideas, sources you've read, topic maps |
-| `calendar` | Time: daily notes and journal |
+| `calendar` | Time: daily notes |
 | `efforts` | Action: work in progress or on hold |
 | `ai` | What the AI should know: about you, rules, skills |
 | `x` | Templates, attachments, the manual |
@@ -125,7 +127,8 @@ The folders and AI files were simplified. After the merge:
 
 1. Move your own notes from `efforts/areas/` to `efforts/on/` or `efforts/simmering/`, and from `atlas/maps/` to `atlas/`.
 2. `ai/mi.md`, `ai/vault-map.md` and `ai/skill-map.md` are now one file, `ai/rules.md`. If you edited them, Git may report conflicts: copy your rules to `ai/rules.md` and your *Current focus* to `efforts/now.md`, then remove the old files with `git rm`. If Git flags a map note it already moved to `atlas/`, just `git add` it.
-3. Point links to the old files at the new one, then review and commit:
+3. `calendar/journal/` is no longer off limits to AI. **Before your next AI session**, move entries you don't want it to read out of the vault, and the rest to `calendar/daily/` or wherever they fit.
+4. Point links to the old files at the new one, then review and commit:
 
 ```sh
 git ls-files -z '*.md' | xargs -0 perl -pi -e 's/\[\[(mi|skill-map|vault-map)(?=[]|#])/[[rules/gi'
@@ -154,7 +157,7 @@ git fetch upstream
 git merge -X find-renames=30% upstream/main
 ```
 
-3. Git will report conflicts for `ai/mi.md`, `ai/vault-map.md` and `ai/skill-map.md`, even if you never edited them. Resolve them with the steps in the section above. For any other conflict, you edited a line the template also changed. Keep your text with the new lowercase paths, then commit.
+3. Git will report conflicts for `ai/mi.md`, `ai/vault-map.md` and `ai/skill-map.md`, even if you never edited them. Resolve them with the steps in the section above. `calendar/journal/journal.md` conflicts too: remove it with `git rm`. For any other conflict, you edited a line the template also changed. Keep your text with the new lowercase paths, then commit.
 4. Update links in your own notes to template notes whose names had spaces. Then run the link command from the section above (again, if you already did), review the change and commit it.
 
 ```sh

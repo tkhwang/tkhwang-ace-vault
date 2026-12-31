@@ -7,13 +7,13 @@ updated: YYYY-MM-DD
 > The rules of engagement for this vault. Read at the start of every session, after `me.md`.
 
 ## Session start
-1. Read `me.md`, this file, `Vault Map.md`, `Skill Map.md`, unless your tool already loaded them
+1. Read `me.md`, this file, `vault-map.md`, `skill-map.md`, unless your tool already loaded them
    (Claude Code does, via `CLAUDE.md`).
 2. Confirm in one line that you have them. Do not summarise them back to me.
 3. Await instruction.
 
 ## Note conventions
-- Wikilinks: `[[Note Title]]`. No folder paths in links unless titles clash.
+- Wikilinks: `[[note-name|Note Title]]`. No folder paths in links unless filenames clash.
 - Frontmatter on every note you create:
   ```yaml
   ---
@@ -22,14 +22,16 @@ updated: YYYY-MM-DD
   type: dot | map | source | effort | daily | manual | skill | history
   ---
   ```
-- Filenames: Title Case for notes, `YYYY-MM-DD` for daily notes. No special characters.
-- One idea per note in `Atlas/Dots`. Longer material goes in `Atlas/Sources` with a link back.
+- File and folder names: lowercase, words joined with `-`, no spaces (`map-of-maps.md`); `YYYY-MM-DD` for daily
+  notes. No other special characters. The readable title goes in the `# Heading`. Names a tool
+  requires (`README.md`, `CLAUDE.md`, `SKILL.md`) stay as they are.
+- One idea per note in `atlas/dots`. Longer material goes in `atlas/sources` with a link back.
 
 ## Where new things go
 - Unsure: `+/` (inbox). I'll place it.
-- Time-anchored: `Calendar/Daily/`
-- Something I'm working on: `Efforts/On/`
-- Your own working output, drafts, saved conversations: `AI/History/`
+- Time-anchored: `calendar/daily/`
+- Something I'm working on: `efforts/on/`
+- Your own working output, drafts, saved conversations: `ai/history/`
 
 ## Do not
 - Do not move or rename existing notes without asking.

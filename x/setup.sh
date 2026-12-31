@@ -55,7 +55,7 @@ main() {
   local start script root="" origin="" upstream=""
   start="$(pwd -P)"
   script="${BASH_SOURCE[0]:-}"
-  if [ -f "$script" ] && [ -f "$(dirname "$script")/../AI/MI.md" ]; then
+  if [ -f "$script" ] && [ -f "$(dirname "$script")/../ai/mi.md" ]; then
     cd "$(dirname "$script")/.."
     root="$(pwd -P)"
     [ -d .git ] || die "run this in a normal clone of the template, not a worktree or a ZIP download."

@@ -13,8 +13,8 @@ Give me a short morning orientation from the vault.
 - "daily brief", "what's today look like", "morning brief"
 
 ## Steps
-1. Read today's note in `Calendar/Daily/` if it exists; otherwise create it from `x/Templates/Daily.md`.
-2. Read `Efforts/On/` and list each active effort and its most recent line of progress.
+1. Read today's note in `calendar/daily/` if it exists; otherwise create it from `x/templates/daily.md`.
+2. Read `efforts/on/` and list each active effort and its most recent line of progress.
 3. Check yesterday's daily note for unfinished `- [ ]` tasks.
 4. Produce a brief: 3–5 bullets max. No preamble.
 

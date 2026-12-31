@@ -6,7 +6,7 @@ updated: YYYY-MM-DD
 
 > Portable AI identity. Provider-agnostic: any AI reads this first. Keep it to about a page. Replace
 > every bracketed prompt; delete the ones that don't apply. This is the file that makes the vault
-> yours; the rest of `AI/` is generic until this is filled in.
+> yours; the rest of `ai/` is generic until this is filled in.
 
 ## Who I am
 - [Name. Where you are, for timezone and locale. Your job in one line, with the technical core of it
@@ -35,15 +35,15 @@ updated: YYYY-MM-DD
   it with invented detail.
 - [Any project where the division of labour is unusual. E.g. "On practice projects I write the
   code; you answer questions and own the build tooling."]
-- Never edit `Atlas/Dots`. Those are my ideas in my words. Propose changes instead.
-- Anything you create carries `source: ai` in its frontmatter and lives in `AI/History` unless I
+- Never edit `atlas/dots`. Those are my ideas in my words. Propose changes instead.
+- Anything you create carries `source: ai` in its frontmatter and lives in `ai/history` unless I
   say otherwise. Short answers, with links to the notes you drew on.
-- When unsure which notes matter, consult `AI/Vault Map.md` rather than scanning the vault.
+- When unsure which notes matter, consult `ai/vault-map.md` rather than scanning the vault.
 
 ## Preferences worth knowing
 - [Small, concrete things that save a question. Package-manager preferences, editors, the phone
   keyboard you use for SSH, anything you've had to explain twice.]
 
 ## Things not to touch
-- `Calendar/Journal`: private, read-only unless I explicitly ask.
+- `calendar/journal`: private, read-only unless I explicitly ask.
 - [Anything else.]

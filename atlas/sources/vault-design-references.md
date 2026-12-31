@@ -37,11 +37,11 @@ canonical ACE example and is worth opening alongside this one.
 - [anthropics/claude-code](https://github.com/anthropics/claude-code): `CLAUDE.md`, the `@` import
   syntax, memory hierarchy, hooks.
 - [anthropics/skills](https://github.com/anthropics/skills): the `SKILL.md` format that
-  `AI/Skills/*/SKILL.md` follow.
+  `ai/skills/*/SKILL.md` follow.
 - [obsidianmd/obsidian-help](https://github.com/obsidianmd/obsidian-help): the whole Obsidian help
   site as markdown.
 
 ## What this template adds
 The split into `me` / `MI` / `Vault Map` / `Skill Map`, the tool-specific stub that only imports
-them, and the `.claude/skills -> AI/Skills` symlink so the same skill files serve both Obsidian and
+them, and the `.claude/skills -> ai/skills` symlink so the same skill files serve both Obsidian and
 the agent. None of the repositories above do exactly that.

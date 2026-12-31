@@ -1,7 +1,7 @@
 {
   "newFileLocation": "folder",
   "newFileFolderPath": "+",
-  "attachmentFolderPath": "x/Attachments",
+  "attachmentFolderPath": "x/attachments",
   "useMarkdownLinks": false,
   "alwaysUpdateLinks": true,
   "showUnsupportedFiles": false

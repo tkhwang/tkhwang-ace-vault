@@ -9,21 +9,21 @@ type: map
 > **Efforts**: what can you work on?
 
 ## Atlas (knowledge)
-- [[Map of Maps]]
+- [[map-of-maps|Map of Maps]]
 
 ## Calendar (time)
 - Today: open via the Daily Notes ribbon icon, or the command palette, "Open today's daily note"
-- [[Journal]]
+- [[journal|Journal]]
 
 ## Efforts (action)
-- [[Now]], the short list
-- [[Efforts]], everything by temperature
+- [[now|Now]], the short list
+- [[efforts|Efforts]], everything by temperature
 
 ## AI (translation layer)
-- [[me]] · [[MI]] · [[Vault Map]] · [[Skill Map]]
+- [[me]] · [[mi|MI]] · [[vault-map|Vault Map]] · [[skill-map|Skill Map]]
 
 ## Manual
-- [[How This Vault Works]]
+- [[how-this-vault-works|How This Vault Works]]
 
 ## Inbox
 - `+` folder. Process weekly; nothing lives there permanently.

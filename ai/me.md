@@ -36,14 +36,12 @@ updated: YYYY-MM-DD
 - [Any project where the division of labour is unusual. E.g. "On practice projects I write the
   code; you answer questions and own the build tooling."]
 - Never edit `atlas/dots`. Those are my ideas in my words. Propose changes instead.
-- Anything you create carries `source: ai` in its frontmatter and lives in `ai/history` unless I
-  say otherwise. Short answers, with links to the notes you drew on.
-- When unsure which notes matter, consult `ai/vault-map.md` rather than scanning the vault.
+- Short answers, with links to the notes you drew on.
+- When unsure which notes matter, consult `ai/rules.md` rather than scanning the vault.
 
 ## Preferences worth knowing
 - [Small, concrete things that save a question. Package-manager preferences, editors, the phone
   keyboard you use for SSH, anything you've had to explain twice.]
 
 ## Things not to touch
-- `calendar/journal`: private, read-only unless I explicitly ask.
-- [Anything else.]
+- [Anything AI may read but must not change.]

@@ -6,6 +6,9 @@
 #   ./x/setup.sh          create a GitHub repo; asks for its name and visibility (needs gh)
 #   ./x/setup.sh <url>    use an empty repo you already created
 #
+# Inside a new clone of your own vault (e.g. on another computer):
+#   ./x/setup.sh          reconnect the template as upstream; nothing else changes
+#
 # Without a clone (clones the template into the folder you choose):
 #   bash -c "$(curl -fsSL https://raw.githubusercontent.com/tkhwang/tkhwang-ace-vault/main/x/setup.sh)" setup [url]
 set -euo pipefail
@@ -44,6 +47,24 @@ resolve_folder() {
   echo "${parent%/}/$(basename "$path")"
 }
 
+# A fresh clone of the user's own vault has only origin: remotes aren't stored in the repo.
+connect_upstream() { # connect_upstream <origin> <upstream>
+  local answer
+  if [ -n "$2" ]; then
+    is_template "$2" || die "upstream is already set to $2. Nothing was changed."
+    good "The template is already connected as upstream. Nothing was changed."
+    return
+  fi
+  info "This is your own vault: $1"
+  info "The template will be added as upstream (fetch only): $TEMPLATE_URL"
+  read -r -p "[*] Continue? [y/N] " answer || answer=""
+  case "$answer" in y|Y|yes) ;; *) bad "Cancelled. Nothing was changed."; exit 1 ;; esac
+  git remote add upstream "$TEMPLATE_URL"
+  git remote set-url --push upstream DISABLED # never push notes to the public repo
+  good "Template connected as upstream (fetch only)"
+  info "To get template updates, see 'Getting template updates' in README.md."
+}
+
 # Everything runs from main, so a partly downloaded script does nothing.
 main() {
   local usage="usage: ./x/setup.sh [repo-url]"
@@ -55,17 +76,18 @@ main() {
   local start script root="" origin="" upstream=""
   start="$(pwd -P)"
   script="${BASH_SOURCE[0]:-}"
-  if [ -f "$script" ] && [ -f "$(dirname "$script")/../ai/mi.md" ]; then
+  if [ -f "$script" ] && [ -f "$(dirname "$script")/../ai/rules.md" ]; then
     cd "$(dirname "$script")/.."
     root="$(pwd -P)"
     [ -d .git ] || die "run this in a normal clone of the template, not a worktree or a ZIP download."
-    [ "$(git symbolic-ref --short HEAD 2>/dev/null)" = main ] || die "switch to the main branch first."
-
     origin="$(remote_url origin)"
     upstream="$(remote_url upstream)"
     if [ -n "$origin" ] && ! is_template "$origin"; then
-      die "origin is already set to $origin. Nothing was changed."
+      [ -z "$url" ] || die "origin is already set to $origin. Nothing was changed."
+      connect_upstream "$origin" "$upstream"
+      return
     fi
+    [ "$(git symbolic-ref --short HEAD 2>/dev/null)" = main ] || die "switch to the main branch first."
     if [ -n "$origin" ] && [ -n "$upstream" ]; then
       die "origin is the template, but an upstream remote also exists. Nothing was changed."
     fi

@@ -13,14 +13,13 @@ type: map
 
 ## Calendar (time)
 - Today: open via the Daily Notes ribbon icon, or the command palette, "Open today's daily note"
-- [[journal|Journal]]
 
 ## Efforts (action)
 - [[now|Now]], the short list
 - [[efforts|Efforts]], everything by temperature
 
 ## AI (translation layer)
-- [[me]] · [[mi|MI]] · [[vault-map|Vault Map]] · [[skill-map|Skill Map]]
+- [[me]] · [[rules|Rules]]
 
 ## Manual
 - [[how-this-vault-works|How This Vault Works]]

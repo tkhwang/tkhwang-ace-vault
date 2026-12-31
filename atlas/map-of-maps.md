@@ -11,5 +11,5 @@ type: map
 
 ## How to grow this
 1. Notes accumulate in `atlas/dots` and `atlas/sources`.
-2. When a cluster forms, create `atlas/maps/<topic>.md` from `x/templates/map.md` and link the cluster.
+2. When a cluster forms, create `atlas/<topic>.md` from `x/templates/map.md` and link the cluster.
 3. Add it here.

@@ -21,7 +21,7 @@ canonical ACE example and is worth opening alongside this one.
   and manuals" as files.
 - [paxsonloveschool-dotcom/obsidian-mind](https://github.com/paxsonloveschool-dotcom/obsidian-mind):
   engineer-oriented; Claude Code hooks inject goals and active projects at session start and a
-  wrap-up command updates indexes. For when hand-maintaining the Vault Map gets old.
+  wrap-up command updates indexes. For when hand-maintaining [[now|Now]] gets old.
 - [YishenTu/claudian](https://github.com/YishenTu/claudian): an Obsidian plugin that embeds the
   agent in the editor. A different approach; its `CLAUDE.md` is a decent example.
 
@@ -42,6 +42,6 @@ canonical ACE example and is worth opening alongside this one.
   site as markdown.
 
 ## What this template adds
-The split into `me` / `MI` / `Vault Map` / `Skill Map`, the tool-specific stub that only imports
+The split into `me` (you) and `rules` (the vault), the tool-specific stub that only imports
 them, and the `.claude/skills -> ai/skills` symlink so the same skill files serve both Obsidian and
 the agent. None of the repositories above do exactly that.

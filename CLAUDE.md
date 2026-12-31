@@ -6,9 +6,7 @@ pulled in below; another AI tool pointed at this vault gets its own stub that do
 ## Translation layer (loaded automatically)
 
 @ai/me.md
-@ai/mi.md
-@ai/vault-map.md
-@ai/skill-map.md
+@ai/rules.md
 
 ## Claude Code specifics
 
@@ -20,4 +18,4 @@ pulled in below; another AI tool pointed at this vault gets its own stub that do
 - **Working directory**: sessions usually start at the vault root. If it has moved, use absolute
   paths under the vault rather than relative ones.
 - **Obsidian is often open** while you work. Editing notes on disk is fine, it picks changes up, but
-  don't touch `.obsidian/` and don't rename or move notes without asking (see `mi.md`).
+  don't touch `.obsidian/` and don't rename or move notes without asking (see `rules.md`).

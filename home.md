@@ -20,7 +20,7 @@ type: map
 - [[efforts|Efforts]], everything by temperature
 
 ## AI (translation layer)
-- [[me]] · [[mi|MI]] · [[vault-map|Vault Map]] · [[skill-map|Skill Map]]
+- [[me]] · [[rules|Rules]]
 
 ## Manual
 - [[how-this-vault-works|How This Vault Works]]

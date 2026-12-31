@@ -8,7 +8,7 @@ type: map
 **Short list:** [[now|Now]]
 
 ## On 🔥
-<!-- active: what you'd work on today -->
+<!-- active: anything you're giving attention to now, with or without a finish line -->
 - (none yet)
 
 ## Simmering ♨️
@@ -19,10 +19,6 @@ type: map
 <!-- parked indefinitely; fine to forget -->
 - (none yet)
 
-## Areas 🏔️
-<!-- ongoing responsibilities, no finish line: health, home, a role -->
-- (none yet)
-
 ---
-Move an effort between sections by moving its file between `efforts/on|simmering|sleeping|areas`.
+Move an effort between sections by moving its file between `efforts/on|simmering|sleeping`.
 Review this note weekly.

@@ -8,7 +8,7 @@ type: map
 > tasks go in the daily note. Review weekly with [[efforts|Efforts]].
 
 - [ ] Fill in `ai/me.md`
-- [ ] Read `ai/mi.md` and change anything you disagree with
+- [ ] Read `ai/rules.md` and change anything you disagree with
 - [ ] Replace the examples in [[repos|Repos]] with your own, or delete it
 
 ## Done recently

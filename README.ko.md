@@ -42,6 +42,8 @@ cd my-vault
 
 템플릿은 `upstream`으로 남고, 노트가 템플릿 저장소로 올라가지 않도록 `upstream` push는 막아 둡니다.
 
+다른 컴퓨터 등에서 내 vault를 다시 clone하면 `upstream`이 없습니다. remote 설정은 저장소에 저장되지 않기 때문입니다. 그 폴더에서 `./x/setup.sh`를 실행하면 다시 연결됩니다.
+
 ### 2. Obsidian에서 열기
 
 **Open folder as vault**를 누르고 내 vault 폴더를 선택합니다. 새 노트 위치(`+`), 데일리 노트, 템플릿, 첨부 파일 폴더는 이미 설정되어 있습니다.

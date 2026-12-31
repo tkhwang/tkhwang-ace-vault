@@ -42,6 +42,8 @@ Without `gh`, create an empty repo yourself and run `./x/setup.sh <repo-url>`, o
 
 The template stays connected as `upstream`, with push disabled so your notes can't end up in the template repo.
 
+If you clone your vault again, for example on another computer, `upstream` is missing because Git doesn't store remotes in the repo. Run `./x/setup.sh` in that folder to reconnect it.
+
 ### 2. Open it in Obsidian
 
 Choose **Open folder as vault** and select your vault folder. The new-note location (`+`), daily notes, templates and attachment folder are already configured.

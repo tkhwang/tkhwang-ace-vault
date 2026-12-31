@@ -48,6 +48,8 @@ cd my-vault
 
 **Open folder as vault**를 누르고 내 vault 폴더를 선택합니다. 새 노트 위치(`+`), 데일리 노트, 템플릿, 첨부 파일 폴더는 이미 설정되어 있습니다.
 
+처음에는 `home.md`를 여세요. 주요 노트로 가는 링크가 모여 있습니다. 평소에는 오늘의 데일리 노트에서 시작하면 됩니다. **Settings → Daily notes → Open daily note on startup**을 켜면 자동으로 열립니다. `home.md`는 탭을 고정하거나 북마크에 추가해 두면 편합니다.
+
 ### 3. AI 연결하기
 
 `ai/me.md`의 `[ ]` 항목을 채운 뒤 vault 폴더에서 Claude Code를 실행합니다. `CLAUDE.md`가 `ai/`의 규칙을 자동으로 불러옵니다.

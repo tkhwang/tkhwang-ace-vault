@@ -48,6 +48,8 @@ If you clone your vault again, for example on another computer, `upstream` is mi
 
 Choose **Open folder as vault** and select your vault folder. The new-note location (`+`), daily notes, templates and attachment folder are already configured.
 
+Open `home.md` first: it links to the main notes. Day to day, start from today's daily note; to open it automatically, turn on **Settings → Daily notes → Open daily note on startup**. Pin or bookmark `home.md` to keep it within reach.
+
 ### 3. Connect your AI
 
 Fill in the `[ ]` prompts in `ai/me.md`, then run Claude Code in the vault folder. `CLAUDE.md` loads the rules in `ai/` automatically.
